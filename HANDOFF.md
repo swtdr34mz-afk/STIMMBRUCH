@@ -18,7 +18,11 @@ stoneware, broken and closed with gold (kintsugi). What was sung is the crack in
 - `dsp/KeyEar.h`, the ear for the key: which notes ring (narrow peaks only, overtones taken off), then the cheapest way through the 24 keys. `keysOf` for a song
   known ahead (D4WN: src/SongEar.h, `Session::feedVoices`), `KeyEar` live. Measured with bench/keys, numbers in bench/README.md. Not in the plugin yet.
 
-## Open
+## Decided 28.12.2026
+- STIMMBRUCH is for D4WN only for now. No release of this plugin, no homepage card, no post, no second plugin for the key. PR #1 stays on `hold`, everything is kept for later.
+- The engine is still changed here first, then copied to D4WN.
+
+## Open (only when the plugin is wanted after all)
 - The key from the beat in other DAWs. Proposed: a small second plugin on the beat or synth track that sends its key to every STIMMBRUCH (24 keys, live), not
   agreed yet. D4WN has it built in and knows the changes ahead.
 - D4WN: the new engine is out since 12.7, with the night look. Its effects list hides this VST3, the built-in one is meant there.
