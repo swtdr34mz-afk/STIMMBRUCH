@@ -21,6 +21,6 @@ stoneware, broken and closed with gold (kintsugi). What was sung is the crack in
 ## Open
 - The key from the beat in other DAWs. Proposed: a small second plugin on the beat or synth track that sends its key to every STIMMBRUCH (24 keys, live), not
   agreed yet. D4WN has it built in and knows the changes ahead.
-- D4WN: branch feat/stimmbruch-core (engine, VIBRATO, STUDIO | LIVE, the keys ahead). Its panel: the new one or the night look, not decided.
+- D4WN: the new engine is out since 12.7, with the night look. Its effects list hides this VST3, the built-in one is meant there.
 - Not tried in a real DAW, on Windows or a Mac, or with a microphone in LIVE. The key ear not with finished rap and trap beats.
 - Ideas, not agreed: follow a beat that is not at A = 440 (the ear hears it already), .scl files, drawing the line by hand (graph mode).
