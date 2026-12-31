@@ -28,3 +28,4 @@ stoneware, broken and closed with gold (kintsugi). What was sung is the crack in
 - D4WN: the new engine is out since 12.7, with the night look. Its effects list hides this VST3, the built-in one is meant there.
 - Not tried in a real DAW, on Windows or a Mac, or with a microphone in LIVE. The key ear not with finished rap and trap beats.
 - Ideas, not agreed: follow a beat that is not at A = 440 (the ear hears it already), .scl files, drawing the line by hand (graph mode).
+- `dsp/Bend.h` (BEND: leaps, stutters, hangs, speech chip) is in the engine and has its knob in D4WN only; the plugin has no knob for it yet. Its tests: D4WN tests/voice_test.cpp. `bench/cli ... bend=0.9 bpm=100` makes a file.
