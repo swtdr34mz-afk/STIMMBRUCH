@@ -1,0 +1,19 @@
+{
+  "swtdCard": 1,
+  "plugin": "STIMMBRUCH",
+  "shelf": "FX",
+  "kind": "voice",
+  "pitch": "none",
+  "tile": {
+    "code": "STB",
+    "name": "STIMMBRUCH",
+    "body": "#10181b",
+    "accent": "#ffb04a"
+  },
+  "tip": {
+    "roles": [
+      "lead"
+    ],
+    "text": "A voice that is nearly there. STIMMBRUCH puts it on the note and sings a second one with it."
+  }
+}
